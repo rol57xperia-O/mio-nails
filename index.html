@@ -25,10 +25,16 @@
 <link rel="stylesheet" href="style-prod.css">
 <link rel="stylesheet" href="mio.css">
 <link rel="stylesheet" href="mio-salon.css">
+<link rel="icon" type="image/png" sizes="128x128" href="assets/mio-vk-avatar.png">
+<style>
+.s-prod .s-bar .s-bar__brand { gap: 10px; }
+.mio-brand-avatar { width: 42px; height: 42px; flex: 0 0 auto; border-radius: 50%; object-fit: cover; }
+@media (max-width: 640px) { .mio-brand-avatar { width: 36px; height: 36px; } }
+</style>
 </head>
 <body class="s-prod" id="top" data-wa="" data-tg="mioulsk" data-max="">
 <header class="s-bar" data-s-bar>
-  <a class="s-bar__brand" href="#top"><i aria-hidden="true"></i>Mio nails</a>
+  <a class="s-bar__brand" href="#top"><img class="mio-brand-avatar" src="assets/mio-vk-avatar.png" width="42" height="42" alt="">Mio nails</a>
   <div class="s-bar__right">
     <a class="s-bar__tel" href="tel:+79278074452">+7 (927) 807-44-52</a>
     <a class="s-btn s-btn--sm" href="https://t.me/mioulsk">Записаться в Telegram</a>
