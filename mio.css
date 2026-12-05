@@ -1,0 +1,63 @@
+:root { --mio-light: #f9f8f2; --mio-pine: #294638; --mio-moss: #526b55; }
+.s-bar { background: var(--mio-light); border-bottom-color: #dbdfd4; }
+.s-bar__brand { color: var(--mio-pine); gap: 0; font-family: var(--f-display); font-size: 1.48rem; letter-spacing: -.025em; }
+.s-bar__brand i { display: none; }
+.s-btn:focus-visible, .s-link:focus-visible, summary:focus-visible, a:focus-visible { outline: 3px solid #296d59; outline-offset: 3px; }
+.s-prod .s-hero { grid-template-columns: minmax(0, 1.18fr) minmax(260px, .82fr); align-items: start; gap: clamp(24px, 5vw, 78px); padding-top: clamp(28px, 6vh, 68px); padding-bottom: clamp(28px, 5vh, 68px); }
+.s-prod .s-hero h1 { max-width: 13ch; margin: 0; font-size: clamp(2.4rem, 5.2vw, 5rem); line-height: .99; letter-spacing: -.035em; hyphens: none; overflow-wrap: normal; }
+.s-prod .s-eyebrow { color: var(--mio-moss); margin-bottom: 12px; text-transform: none; letter-spacing: .01em; font-weight: 650; font-size: .9rem; }
+.s-hero .s-lead { margin: 14px 0 0; max-width: 42ch; }
+.s-hero .s-rating { margin: 12px 0 0; }
+.s-prod .s-hero__photo { display: block; margin: 0; }
+.s-prod .s-hero__photo img { display: block; width: 100%; aspect-ratio: 1.24; max-height: 340px; border: 0; border-radius: 12px; object-fit: cover; background: #e4e6df; }
+.s-prod .s-hero__widget { position: static; min-width: 0; }
+.mio-booking { display: grid; justify-items: start; gap: 8px; margin-top: 15px; padding: 18px 20px; border-radius: 12px; background: #e8eee3; border: 1px solid #d5e0d1; box-shadow: none; }
+.mio-booking h2, .mio-booking p { margin: 0; }
+.mio-booking h2 { font-size: 1.35rem; }
+.mio-booking p { color: var(--c-ink-soft); font-size: .91rem; }
+.mio-booking .s-btn { min-height: 44px; margin-top: 2px; white-space: nowrap; }
+.s-board__row, .s-contacts > * { min-width: 0; }
+.s-board__price { white-space: normal; }
+.s-photos { margin-top: 20px; }
+.mio-photo-credit { margin: 10px 0 0; color: var(--c-ink-soft); font-size: .85rem; }
+.mio-route { display: grid; gap: 10px; align-content: start; margin: 0; }
+.mio-route img { display: block; width: 100%; max-height: 310px; object-fit: cover; border-radius: 10px; }
+.mio-route figcaption { color: var(--c-ink-soft); font-size: .92rem; }
+.s-contacts__actions { justify-content: flex-start; }
+@media(max-height: 650px) and (min-width: 961px) {
+  .s-prod .s-hero__photo img { max-height: 245px; }
+}
+@media(max-width: 960px) and (min-width: 641px) {
+  .s-prod .s-hero { gap: 22px; }
+  .s-prod .s-hero h1 { font-size: clamp(2.3rem, 5.8vw, 4rem); }
+}
+@media(max-width: 640px) {
+  .s-prod .s-hero { grid-template-columns: 1fr; gap: 16px; padding-top: 20px; padding-bottom: 24px; }
+  .s-prod .s-hero h1 { font-size: clamp(1.95rem, 8.25vw, 2.85rem); line-height: 1.01; max-width: 17ch; }
+  .s-prod .s-eyebrow { margin-bottom: 8px; font-size: .82rem; }
+  .s-hero .s-lead { margin-top: 10px; font-size: .9rem; }
+  .s-hero .s-rating { margin-top: 8px; font-size: .82rem; }
+  .s-prod .s-hero__photo img { aspect-ratio: auto; height: clamp(106px, 30vw, 165px); object-position: center 57% !important; }
+  .mio-booking { margin-top: 9px; gap: 4px; padding: 10px 12px; }
+  .mio-booking h2 { font-size: 1.13rem; }
+  .mio-booking p { font-size: .84rem; }
+  .mio-booking .s-btn { min-height: 44px; }
+  .s-bar__right > .s-btn { display: none; }
+  .s-dock .s-btn { flex: 1; }
+  .s-board__row { flex-wrap: wrap; column-gap: 8px; }
+  .s-board__price { max-width: 100%; }
+  .s-contacts__actions { align-items: start; }
+}
+
+
+.s-prod .s-hero h1 { max-width: 20ch; font-size: clamp(2.4rem, 4.65vw, 4.25rem); }
+.s-prod .s-bar .s-bar__brand { font-size: 1.48rem; }
+.mio-route { max-width: 570px; }
+.mio-route img { max-height: 340px; object-position: center; }
+@media (max-width: 640px) {
+  .s-prod .s-hero h1 { max-width: 17ch; font-size: clamp(1.95rem, 8.25vw, 2.85rem); }
+  .mio-booking { display: block; padding: 0; border: 0; background: none; }
+  .mio-booking h2, .mio-booking p { display: none; }
+  .s-prod .s-foot { padding-bottom: 48px; }
+  html { scroll-padding-bottom: 85px; }
+}

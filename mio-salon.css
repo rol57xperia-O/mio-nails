@@ -1,0 +1,27 @@
+.mio-picture-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(14px, 2vw, 24px);
+}
+.mio-picture-grid figure { min-width: 0; margin: 0; }
+.mio-picture-grid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 12px;
+  background: #e4e6df;
+}
+.mio-picture--hall img { object-position: 50% 60%; }
+.mio-picture--table img { object-position: 50% 69%; }
+.mio-picture-grid figcaption, .mio-route-note {
+  margin: 8px 0 0;
+  color: var(--c-ink-soft);
+  font-size: .92rem;
+}
+.mio-approach { margin-top: clamp(18px, 3vw, 28px); }
+.mio-route-note { margin-top: 16px; }
+@media (max-width: 540px) {
+  .mio-picture-grid { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .mio-interior img { aspect-ratio: 3 / 2; }
+}
