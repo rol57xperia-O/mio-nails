@@ -5,10 +5,10 @@
 <meta name="robots" content="noindex, nofollow" data-publish>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mio nails · Ногтевая студия</title>
-<meta name="description" content="2-й переулок Мира, 24. Запись через администратора в Telegram.">
+<meta name="description" content="2-й переулок Мира, 24. Запись в Telegram или ВКонтакте.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Маникюр, педикюр и оформление бровей">
-<meta property="og:description" content="2-й переулок Мира, 24. Запись через администратора в Telegram.">
+<meta property="og:description" content="2-й переулок Мира, 24. Запись в Telegram или ВКонтакте.">
 <meta property="og:image" content="assets/mio-hero.webp">
 <link rel="preload" as="image" href="assets/mio-hero.webp" fetchpriority="high">
 
@@ -31,13 +31,27 @@
 .mio-brand-avatar { width: 42px; height: 42px; flex: 0 0 auto; border-radius: 50%; object-fit: cover; }
 @media (max-width: 640px) { .mio-brand-avatar { width: 36px; height: 36px; } }
 </style>
+
+<style>
+.mio-channel-pair { display: grid; width: fit-content; max-width: 100%; gap: 8px; grid-template-columns: repeat(2,minmax(0,1fr)); align-items: stretch; }
+.mio-channel-pair .mio-channel, .s-dock .mio-channel { padding-inline: 14px; white-space: nowrap; }
+.mio-channel--vk { background: #e6eee3; color: #233b30; border-color: #9baa9d; }
+.mio-channel--vk:hover { background: #d7e5d4; color: #233b30; }
+.s-bar .mio-channel-pair .mio-channel { min-height: 40px; }
+.mio-booking .mio-channel-pair .mio-channel { margin-top: 2px; min-height: 44px; }
+@media (max-width: 640px) {
+  .s-bar .mio-channel-pair { display: none; }
+  .s-dock { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .s-dock .mio-channel { min-width: 0; min-height: 48px; }
+}
+</style>
 </head>
 <body class="s-prod" id="top" data-wa="" data-tg="mioulsk" data-max="">
 <header class="s-bar" data-s-bar>
   <a class="s-bar__brand" href="#top"><img class="mio-brand-avatar" src="assets/mio-vk-avatar.png" width="42" height="42" alt="">Mio nails</a>
   <div class="s-bar__right">
     <a class="s-bar__tel" href="tel:+79278074452">+7 (927) 807-44-52</a>
-    <a class="s-btn s-btn--sm" href="https://t.me/mioulsk">Записаться в Telegram</a>
+    <div class="mio-channel-pair" role="group" aria-label="Запись на визит"><a class="s-btn s-btn--sm mio-channel" data-channel="telegram" aria-label="Записаться в Telegram" href="https://t.me/mioulsk">Telegram</a><a class="s-btn s-btn--sm mio-channel mio-channel--vk" data-channel="vk" aria-label="Записаться ВКонтакте" href="https://vk.me/mio_ulsk">ВКонтакте</a></div>
   </div>
 </header>
 <main>
@@ -45,12 +59,12 @@
     <div class="s-hero__text">
       <p class="s-eyebrow">Ногтевая студия в Ульяновске</p>
       <h1>Маникюр, педикюр и оформление бровей</h1>
-      <p class="s-lead">2-й переулок Мира, 24. Запись через администратора в Telegram.</p>
+      <p class="s-lead">2-й переулок Мира, 24. Запись в Telegram или ВКонтакте.</p>
       
       <p class="s-rating"><b>5,0</b> на Яндекс.Картах · 283 отзыва</p>
       
     </div>
-    <div class="s-hero__widget" id="widget"><figure class="s-hero__photo"><img class="" src="assets/mio-hero.webp" alt="Маникюр с серебристым рисунком, фото из карточки Mio nails" fetchpriority="high" decoding="async" style="object-position:center 55%"></figure><div class="s-widget mio-booking"><h2>Запись на визит</h2><p>Напишите, какую услугу хотите и какой день удобен.</p><a class="s-btn" href="https://t.me/mioulsk">Записаться в Telegram</a></div></div>
+    <div class="s-hero__widget" id="widget"><figure class="s-hero__photo"><img class="" src="assets/mio-hero.webp" alt="Маникюр с серебристым рисунком, фото из карточки Mio nails" fetchpriority="high" decoding="async" style="object-position:center 55%"></figure><div class="s-widget mio-booking"><h2>Запись на визит</h2><p>Напишите, какую услугу хотите и какой день удобен.</p><div class="mio-channel-pair" role="group" aria-label="Запись на визит"><a class="s-btn mio-channel" data-channel="telegram" aria-label="Записаться в Telegram" href="https://t.me/mioulsk">Telegram</a><a class="s-btn mio-channel mio-channel--vk" data-channel="vk" aria-label="Записаться ВКонтакте" href="https://vk.me/mio_ulsk">ВКонтакте</a></div></div></div>
     
   </section>
 
@@ -80,7 +94,7 @@
   <section class="s-section s-reveal">
     <header class="s-section__head"><h2>Как записаться</h2></header>
     <ol class="s-steps">
-      <li class="s-steps__item"><span class="s-steps__n">01</span><h3>Напишите в Telegram</h3><p>Укажите услугу и удобный день.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">01</span><h3>Выберите мессенджер</h3><p>Укажите услугу и удобный день.</p></li>
       <li class="s-steps__item"><span class="s-steps__n">02</span><h3>Уточните время и цену</h3><p>Администратор подскажет, когда есть место и сколько стоит выбранная услуга.</p></li>
     </ol>
   </section>
@@ -98,7 +112,7 @@
     <header class="s-section__head"><h2>Перед визитом</h2></header>
     <ul class="s-promises">
       <li><h3>Оплата картой</h3><p>В студии принимают банковские карты.</p></li>
-      <li><h3>Подарочные сертификаты</h3><p>Доступность и номинал можно уточнить в Telegram.</p></li>
+      <li><h3>Подарочные сертификаты</h3><p>Доступность и номинал можно уточнить у администратора.</p></li>
     </ul>
   </section>
 
@@ -126,7 +140,7 @@
         <div><dt>Телефон</dt><dd><a href="tel:+79278074452">+7 (927) 807-44-52</a></dd></div>
       </dl>
       <div class="s-contacts__actions">
-        <a class="s-btn" href="https://t.me/mioulsk">Записаться в Telegram</a>
+        <div class="mio-channel-pair" role="group" aria-label="Запись на визит"><a class="s-btn mio-channel" data-channel="telegram" aria-label="Записаться в Telegram" href="https://t.me/mioulsk">Telegram</a><a class="s-btn mio-channel mio-channel--vk" data-channel="vk" aria-label="Записаться ВКонтакте" href="https://vk.me/mio_ulsk">ВКонтакте</a></div>
         
         
       </div>
@@ -138,7 +152,7 @@
     <p class="mio-route-note">Вход с внешней стороны дома, рядом с оптикой. Студия на 2-м этаже. <a class="s-link" href="https://yandex.com/maps/org/mio/29462141549/">Открыть карту</a></p></section>
 </main>
 <footer class="s-foot"><p>Mio nails · Ульяновск</p><p>Вход рядом с оптикой</p></footer>
-<nav class="s-dock" aria-label="Быстрая связь"><a class="s-btn" href="https://t.me/mioulsk">Записаться в Telegram</a></nav>
+<nav class="s-dock" aria-label="Быстрая запись"><a class="s-btn mio-channel" data-channel="telegram" aria-label="Записаться в Telegram" href="https://t.me/mioulsk">Telegram</a><a class="s-btn mio-channel mio-channel--vk" data-channel="vk" aria-label="Записаться ВКонтакте" href="https://vk.me/mio_ulsk">ВКонтакте</a></nav>
 <script src="style.js" defer></script>
 </body>
 </html>
